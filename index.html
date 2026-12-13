@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Checker</title>
+</head>
+<body>
+
+    <h1>😊 Mood Checker</h1>
+
+    <form action="/check" method="POST">
+
+        <label>How is your mood today?</label>
+
+        <select name="mood">
+            <option value="Happy">Happy</option>
+            <option value="Sad">Sad</option>
+            <option value="Angry">Angry</option>
+            <option value="Excited">Excited</option>
+            <option value="Tired">Tired</option>
+        </select>
+
+        <br><br> 
+
+        <button type="submit">Check My Mood</button>
+
+    </form>
+
+    {% if message %}
+        <h2>Your Mood: {{ selected }}</h2>
+        <h3>{{ message }}</h3>
+    {% endif %}
+
+</body>
+</html>
